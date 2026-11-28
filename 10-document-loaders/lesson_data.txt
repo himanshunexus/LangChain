@@ -1,0 +1,2 @@
+LangChain applications can load source material into Document objects.
+Each document contains page content and metadata about where it came from.
